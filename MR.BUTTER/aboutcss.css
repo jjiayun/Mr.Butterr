@@ -1,0 +1,250 @@
+/*bar*/
+.navbar .nav-link[href="aboutus.html"] {
+    color: #FF3000;
+}
+
+.LOGO_BUTTER {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.mrbutter_navbar {
+    background-color: #fff5d9;
+    padding: 0px 10px;
+}
+
+.mrbutterlogo_navbar {
+    width:100%;
+}
+
+.navbar-toggler {
+    padding: 4px 8px;
+    border: 1px solid #441004;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #441004;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.brand-logo:hover {
+    color: #441004;
+}
+
+.navbar .nav-link {
+    color: #441004;
+    font-weight: 600;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.navbar .nav-link:hover {
+    color: #bd782e;
+}
+
+.navbar-nav{
+    margin-left:20px ;
+}
+
+/*about us*/
+.about_title {
+    width: 100%;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+}
+
+.about_title img {
+    width: 100%;
+    height: 80%;
+    object-fit: cover;
+    opacity: 0.6;
+}
+
+.about_title h1 {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #441004;
+    font-size: 55px;
+    font-weight: bold;
+}
+
+/*ourstory*/
+.about_us {
+    background-color: #EFBB55;
+    margin: 20px 80px;
+    padding: 0;
+    overflow: hidden;
+}
+
+.about_us h1 {
+    color: #441004;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.about_us p {
+    color: #653516;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.image_cake {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    
+}
+
+/* Our_Beginning */
+.our_begining {
+    background-color: white;
+    margin: 50px 80px;
+    padding: 30px;
+}
+
+.our_begining h1 {
+    color: #441004;
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.our_begining p {
+    color: #653516;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+.big-text {
+    font-size: 25px;
+    font-weight: regular;
+    color: #441004;
+}
+
+.image_tangchi {
+    width: 100%;
+    height: 526px;
+    border-radius: 30px;
+    object-fit: contain;
+    display: block;
+}
+
+.keep-going {
+    text-align: center;
+    margin: 50px 100px;
+    color: #441004;
+}
+
+.bold-word {
+    margin: 50px 100px;
+}
+
+.bold-word h1 {
+    font-size: 70px;
+    font-weight: bold;
+    color: #79380B;
+    line-height: 1.2;
+}
+
+
+/*di bu list*/
+.footer {
+    width: 100%;
+    background-color: #FEE39F;
+    padding: 50px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.opening {
+    width: 22%;
+}
+
+.shop-quick-list {
+    width: 16%;
+}
+
+.quick-list {
+    width: 16%;
+}
+
+.contact-list {
+    width: 38%;
+}
+
+.footer h3 {
+    color: #441004;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer p,
+.footer a {
+    color: #441004;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer p {
+    margin-bottom: 12px;
+}
+
+.footer a {
+    display: block;
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+.footer a:hover {
+    color: #441004;
+}
+
+.footer i {
+    color: #441004;
+    margin-right: 8px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-icons a {
+    font-size: 25px;
+}
+
+.footer-line {
+    width: 100%;
+}
+
+.footer-line img {
+    width: 100%;
+    display: block;
+}
+
+.copyright {
+    width: 100%;
+    background-color: #FEE39F;
+    text-align: center;
+    padding: 15px;
+}
+
+.copyright p {
+    color: #441004;
+    font-size: 14px;
+    margin: 0;
+}
